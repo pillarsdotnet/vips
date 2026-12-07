@@ -1,3 +1,15 @@
+vips (8.19.0-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Wed, 02 Dec 2026 17:32:52 +0100
+
+vips (8.18.8-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Fri, 27 Nov 2026 17:13:00 +0100
+
 vips (8.18.7-1) unstable; urgency=medium
 
   * New upstream release.
