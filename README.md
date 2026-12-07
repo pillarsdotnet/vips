@@ -1,11 +1,11 @@
 # `vips` — `backport` packaging
 
-Debian's **`vips` 8.18.7-1** rebuilt for Ubuntu series that ship something
+Debian's **`vips` 8.19.0-1** rebuilt for Ubuntu series that ship something
 older, and published to the `Forgejo` Debian registry.
 
-`stonking` (26.10) carries `libvips42t64 8.18.5-1`; this brings 8.18.7.
+`stonking` (26.10) carries `libvips42t64 8.18.5-1`; this brings 8.19.0.
 
-**`Resolute` (26.04) is deliberately not built.** `vips` 8.18.7 build-depends on
+**`Resolute` (26.04) is deliberately not built.** `vips` 8.19.0 build-depends on
 `libopenexr-dev (>= 3.4.6+ds-4)` and resolute ships `3.1.13-2build1` — three
 major versions behind, where `stonking` has `3.4.6+ds-4ubuntu3`. Backporting `vips`
 there means backporting OpenEXR first, and likely `Imath` behind that, for a
@@ -18,7 +18,7 @@ built: the registry has only ever held `~ubuntu26.10~` `vips` packages.
 build time from the `.dsc` named in `.forgejo/upstream.conf`:
 
 ```sh
-UPSTREAM_DSC=https://deb.debian.org/debian/pool/main/v/vips/vips_8.18.7-1.dsc
+UPSTREAM_DSC=https://deb.debian.org/debian/pool/main/v/vips/vips_8.19.0-1.dsc
 ```
 
 That keeps the repository at a couple of hundred kilobytes instead of carrying
@@ -27,7 +27,7 @@ a source tree, and makes rebasing onto a newer upstream a one-line change.
 every build, so nothing is trusted on the strength of a URL alone.
 
 The packaging delta against Debian is currently **nothing at all** — `debian/`
-is Debian's `8.18.7-1` verbatim, and CI adds the `backport` changelog entry at
+is Debian's `8.19.0-1` verbatim, and CI adds the `backport` changelog entry at
 build time. This is a straight rebuild, not a patched fork. If that stops being
 true, the difference will live in `debian/` and show up in `git diff`, which is
 the point of having this repository at all.

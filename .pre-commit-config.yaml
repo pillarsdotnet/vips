@@ -19,6 +19,10 @@ repos:
       - id: check-yaml
       - id: end-of-file-fixer
       - id: trailing-whitespace
+        # The LGPL text separates its sections with form feeds, which this
+        # hook counts as trailing whitespace. The licence is upstream's text
+        # verbatim, so it is exempt rather than reformatted.
+        exclude: ^LICENSE$
 
   - repo: https://github.com/rbubley/mirrors-prettier
     rev: v3.10.1
